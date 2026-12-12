@@ -1,8 +1,8 @@
 # Shared Python environment for the AI Agent Developer Specialization.
-# Uncomment and install packages as needed for the course notebooks and scripts
-# to match the exact versions used in your assignments.
+# Core dependencies for Course 1+:
+litellm
+python-dotenv
 
-# openai
-# python-dotenv
+# Optional packages for later notebooks/labs:
+# google-genai
 # jupyter
-# litellm
