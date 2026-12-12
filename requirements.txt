@@ -1,0 +1,8 @@
+# Shared Python environment for the AI Agent Developer Specialization.
+# Uncomment and install packages as needed for the course notebooks and scripts
+# to match the exact versions used in your assignments.
+
+# openai
+# python-dotenv
+# jupyter
+# litellm
