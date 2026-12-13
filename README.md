@@ -6,7 +6,7 @@ Coursework, notes, prompts, and project implementations for the **AI Agent Devel
 
 | # | Course | Est. Hours | Status | Folder |
 | - | ------ | ---------- | ------ | ------ |
-| 1 | AI Agents and Agentic AI with Python & Generative AI | 11 hours | In Progress | [01 - AI Agents and Agentic AI with Python & Generative AI](./01%20-%20AI%20Agents%20and%20Agentic%20AI%20with%20Python%20%26%20Generative%20AI/) |
+| 1 | AI Agents and Agentic AI with Python & Generative AI | 11 hours | Completed | [01 - AI Agents and Agentic AI with Python & Generative AI](./01%20-%20AI%20Agents%20and%20Agentic%20AI%20with%20Python%20%26%20Generative%20AI/) |
 | 2 | AI Agents and Agentic AI Architecture in Python | 7 hours | Not Started | [02 - AI Agents and Agentic AI Architecture in Python](./02%20-%20AI%20Agents%20and%20Agentic%20AI%20Architecture%20in%20Python/) |
 | 3 | OpenAI GPTs: Creating Your Own Custom AI Assistants | 7 hours | Not Started | [03 - OpenAI GPTs - Creating Your Own Custom AI Assistants](./03%20-%20OpenAI%20GPTs%20-%20Creating%20Your%20Own%20Custom%20AI%20Assistants/) |
 | 4 | Prompt Engineering for ChatGPT | 19 hours | Not Started | [04 - Prompt Engineering for ChatGPT](./04%20-%20Prompt%20Engineering%20for%20ChatGPT/) |
