@@ -2,6 +2,7 @@
 # Core dependencies for Course 1+:
 litellm
 python-dotenv
+jsonschema
 
 # Optional packages for later notebooks/labs:
 # google-genai

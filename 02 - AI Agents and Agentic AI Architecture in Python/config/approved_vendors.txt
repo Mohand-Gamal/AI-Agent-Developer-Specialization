@@ -1,0 +1,7 @@
+Version: 2026.2
+Approved IT Equipment Vendors:
+- Tech Solutions Inc.
+- Northstar Hardware LLC
+- CloudEdge Systems
+
+Policy Note: Any IT equipment invoice from a vendor not listed above requires Procurement Vendor Onboarding review prior to payment.

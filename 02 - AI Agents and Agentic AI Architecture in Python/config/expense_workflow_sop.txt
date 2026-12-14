@@ -1,0 +1,7 @@
+Version: 2026.1
+Expense Approval & Escalation SOP:
+1. If an invoice is fully compliant across all policies, route to "Auto-Approve & Schedule Payment" (owner: Accounts Payable System, requires_escalation: false).
+2. If an invoice violates the $5,000 pre-approval threshold, route to "VP Finance Pre-Approval Review" (owner: Finance Leadership, requires_escalation: true).
+3. If an IT equipment invoice is from an unapproved vendor, route to "Procurement Vendor Onboarding & Security Review" (owner: Procurement Team, requires_escalation: true).
+4. If multiple violations exist, escalate to "Joint Finance & Procurement Exception Committee" (owner: Compliance Officer, requires_escalation: true).
+5. Always attach the document versions and SHA-256 hashes used to reach the decision for audit traceability.
